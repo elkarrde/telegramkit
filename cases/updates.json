@@ -1,0 +1,1140 @@
+{
+  "about": "What Telegram sends to a webhook, and what each part of it is. `links` are the web addresses in the message.",
+  "updates": [
+    {
+      "name": "text",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "hello there"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "hello there",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "command",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "/me"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "/me",
+        "command": "me",
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "command with words",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "/check  one two "
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "/check  one two ",
+        "command": "check",
+        "args": "one two",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "command for this bot, as a group sends it",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "/Check@Some_Bot one"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "/Check@Some_Bot one",
+        "command": "check",
+        "args": "one",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "line break after the command",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "/check\none\ntwo"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "/check\none\ntwo",
+        "command": "check",
+        "args": "one\ntwo",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "space before it",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": " /start Labc"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": " /start Labc",
+        "command": "start",
+        "args": "Labc",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "a slash alone",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "/"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "/",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "a slash and a space",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "/ me"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "/ me",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "not at the start",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "see /me"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "see /me",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "photo with a caption",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "caption": "/me x",
+          "photo": []
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "/me x",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "no text",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "sticker": {}
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "group",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": -100200300400,
+            "type": "supergroup"
+          },
+          "text": "hi"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": -100200300400,
+        "chat_type": "supergroup",
+        "private": false,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "hi",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "forum topic",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "hi",
+          "is_topic_message": true,
+          "message_thread_id": 9
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": 9,
+        "text": "hi",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "a thread that is no topic",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "hi",
+          "message_thread_id": 9
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "hi",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "no sender",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "chat": {
+            "id": -5,
+            "type": "group"
+          },
+          "text": "hi"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": -5,
+        "chat_type": "group",
+        "private": false,
+        "sender": null,
+        "username": null,
+        "message_id": 5,
+        "thread": null,
+        "text": "hi",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "large ids",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 4503599627370495
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "hi"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 4503599627370495,
+        "username": null,
+        "message_id": 5,
+        "thread": null,
+        "text": "hi",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "button",
+      "update": {
+        "update_id": 7,
+        "callback_query": {
+          "id": "77",
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "data": "ok:abc",
+          "message": {
+            "message_id": 9,
+            "chat": {
+              "id": 1001,
+              "type": "private"
+            },
+            "from": {
+              "id": 1
+            },
+            "text": "/me question"
+          }
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "callback",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 9,
+        "thread": null,
+        "text": "",
+        "command": null,
+        "args": "",
+        "data": "ok:abc",
+        "callback_id": "77",
+        "links": []
+      }
+    },
+    {
+      "name": "button without its message",
+      "update": {
+        "update_id": 7,
+        "callback_query": {
+          "id": "77",
+          "from": {
+            "id": 1001
+          },
+          "inline_message_id": "x",
+          "data": "ok"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "callback",
+        "chat": null,
+        "chat_type": null,
+        "private": false,
+        "sender": 1001,
+        "username": null,
+        "message_id": null,
+        "thread": null,
+        "text": "",
+        "command": null,
+        "args": "",
+        "data": "ok",
+        "callback_id": "77",
+        "links": []
+      }
+    },
+    {
+      "name": "another kind",
+      "update": {
+        "update_id": 7,
+        "edited_message": {
+          "message_id": 5,
+          "chat": {
+            "id": 1,
+            "type": "private"
+          },
+          "text": "x"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": null,
+        "chat": null,
+        "chat_type": null,
+        "private": false,
+        "sender": null,
+        "username": null,
+        "message_id": null,
+        "thread": null,
+        "text": "",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "wrong types",
+      "update": {
+        "update_id": "7",
+        "message": {
+          "message_id": "5",
+          "from": [
+            1
+          ],
+          "chat": {
+            "id": "1001",
+            "type": 5
+          },
+          "text": [
+            "/me"
+          ]
+        }
+      },
+      "is": {
+        "id": null,
+        "kind": "message",
+        "chat": null,
+        "chat_type": null,
+        "private": false,
+        "sender": null,
+        "username": null,
+        "message_id": null,
+        "thread": null,
+        "text": "",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "true is not an id",
+      "update": {
+        "update_id": true,
+        "message": {
+          "message_id": true,
+          "from": {
+            "id": true
+          },
+          "chat": {
+            "id": true,
+            "type": "private"
+          }
+        }
+      },
+      "is": {
+        "id": null,
+        "kind": "message",
+        "chat": null,
+        "chat_type": "private",
+        "private": true,
+        "sender": null,
+        "username": null,
+        "message_id": null,
+        "thread": null,
+        "text": "",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "message is not an object",
+      "update": {
+        "update_id": 7,
+        "message": "x"
+      },
+      "is": {
+        "id": 7,
+        "kind": null,
+        "chat": null,
+        "chat_type": null,
+        "private": false,
+        "sender": null,
+        "username": null,
+        "message_id": null,
+        "thread": null,
+        "text": "",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "empty",
+      "update": {},
+      "is": {
+        "id": null,
+        "kind": null,
+        "chat": null,
+        "chat_type": null,
+        "private": false,
+        "sender": null,
+        "username": null,
+        "message_id": null,
+        "thread": null,
+        "text": "",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "links: in text",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "see (https://en.wikipedia.org/wiki/Foo_(bar)), and https://x.example/a."
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "see (https://en.wikipedia.org/wiki/Foo_(bar)), and https://x.example/a.",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": [
+          "https://en.wikipedia.org/wiki/Foo_(bar)",
+          "https://x.example/a"
+        ]
+      }
+    },
+    {
+      "name": "links: in a caption",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "caption": "https://x.example/a"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "https://x.example/a",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": [
+          "https://x.example/a"
+        ]
+      }
+    },
+    {
+      "name": "links: capitals, once each",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "HTTPS://x.example/a https://x.example/b HTTPS://x.example/a"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "HTTPS://x.example/a https://x.example/b HTTPS://x.example/a",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": [
+          "HTTPS://x.example/a",
+          "https://x.example/b"
+        ]
+      }
+    },
+    {
+      "name": "links: behind words",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "this",
+          "entities": [
+            {
+              "type": "text_link",
+              "offset": 0,
+              "length": 4,
+              "url": "https://x.example/a"
+            }
+          ]
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "this",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": [
+          "https://x.example/a"
+        ]
+      }
+    },
+    {
+      "name": "links: behind words, not the web",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "this",
+          "entities": [
+            {
+              "type": "text_link",
+              "url": "tg://user?id=1"
+            },
+            {
+              "type": "text_link"
+            },
+            "x"
+          ]
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "this",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "links: an address alone, without https",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "x.example/someone"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "x.example/someone",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": [
+          "x.example/someone"
+        ]
+      }
+    },
+    {
+      "name": "links: an address among words, without https",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "see x.example/someone"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "see x.example/someone",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "links: none",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "no links here."
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "no links here.",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": []
+      }
+    },
+    {
+      "name": "links: quotes and brackets around it",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "\"https://x.example/a\" <https://x.example/b>"
+        }
+      },
+      "is": {
+        "id": 7,
+        "kind": "message",
+        "chat": 1001,
+        "chat_type": "private",
+        "private": true,
+        "sender": 1001,
+        "username": "someone",
+        "message_id": 5,
+        "thread": null,
+        "text": "\"https://x.example/a\" <https://x.example/b>",
+        "command": null,
+        "args": "",
+        "data": null,
+        "callback_id": null,
+        "links": [
+          "https://x.example/a",
+          "https://x.example/b"
+        ]
+      }
+    }
+  ],
+  "not_updates": [
+    "",
+    "x",
+    "[]",
+    "[1, 2]",
+    "null",
+    "5",
+    "\"x\"",
+    "{\"update_id\":"
+  ]
+}

@@ -1,0 +1,29 @@
+[project]
+name = "telegramkit"
+version = "0.1.0"
+description = "What Telegram bots on a webhook have in common: who may call it, reading updates, texts, buttons and calls to the Bot API"
+readme = "README.md"
+license = "MPL-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31"]
+
+[project.urls]
+Source = "https://github.com/elkarrde/telegramkit"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["python/telegramkit"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "B", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["telegramkit", "stand_in"]

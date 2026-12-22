@@ -1,0 +1,70 @@
+{
+  "about": "Who may call the webhook: the secret in the app's settings, and what the header X-Telegram-Bot-Api-Secret-Token said (null: no such header).",
+  "requests": [
+    {
+      "secret": "s3cret",
+      "sent": "s3cret",
+      "ok": true
+    },
+    {
+      "secret": "s3cret",
+      "sent": "wrong",
+      "ok": false
+    },
+    {
+      "secret": "s3cret",
+      "sent": "",
+      "ok": false
+    },
+    {
+      "secret": "s3cret",
+      "sent": null,
+      "ok": false
+    },
+    {
+      "secret": "s3cret",
+      "sent": "s3cre",
+      "ok": false
+    },
+    {
+      "secret": "s3cret",
+      "sent": "š3cret",
+      "ok": false
+    },
+    {
+      "secret": "",
+      "sent": "",
+      "ok": false
+    },
+    {
+      "secret": "",
+      "sent": null,
+      "ok": false
+    },
+    {
+      "secret": null,
+      "sent": null,
+      "ok": false
+    },
+    {
+      "secret": null,
+      "sent": "",
+      "ok": false
+    }
+  ],
+  "secrets": {
+    "about": "What Telegram takes as a secret.",
+    "ok": [
+      "a",
+      "A-z_09",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ],
+    "refused": [
+      "",
+      "a b",
+      "a\n",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "š"
+    ]
+  }
+}

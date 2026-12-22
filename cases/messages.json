@@ -1,0 +1,217 @@
+{
+  "about": "What is sent to Telegram.",
+  "reply": [
+    {
+      "name": "to a message",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "hi"
+        }
+      },
+      "html": "yes",
+      "rows": null,
+      "out": {
+        "chat_id": 1001,
+        "text": "yes",
+        "parse_mode": "HTML",
+        "link_preview_options": {
+          "is_disabled": true
+        },
+        "reply_parameters": {
+          "message_id": 5,
+          "allow_sending_without_reply": true
+        }
+      }
+    },
+    {
+      "name": "in a forum topic",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "hi",
+          "is_topic_message": true,
+          "message_thread_id": 9
+        }
+      },
+      "html": "yes",
+      "rows": null,
+      "out": {
+        "chat_id": 1001,
+        "text": "yes",
+        "parse_mode": "HTML",
+        "link_preview_options": {
+          "is_disabled": true
+        },
+        "reply_parameters": {
+          "message_id": 5,
+          "allow_sending_without_reply": true
+        },
+        "message_thread_id": 9
+      }
+    },
+    {
+      "name": "with buttons",
+      "update": {
+        "update_id": 7,
+        "message": {
+          "message_id": 5,
+          "from": {
+            "id": 1001,
+            "username": "someone"
+          },
+          "chat": {
+            "id": 1001,
+            "type": "private"
+          },
+          "text": "hi"
+        }
+      },
+      "html": "yes?",
+      "rows": [
+        [
+          [
+            "Yes",
+            "ok:1"
+          ],
+          [
+            "No",
+            "no:1"
+          ]
+        ],
+        [
+          [
+            "Open",
+            "https://x.example/"
+          ]
+        ]
+      ],
+      "out": {
+        "chat_id": 1001,
+        "text": "yes?",
+        "parse_mode": "HTML",
+        "link_preview_options": {
+          "is_disabled": true
+        },
+        "reply_parameters": {
+          "message_id": 5,
+          "allow_sending_without_reply": true
+        },
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "Yes",
+                "callback_data": "ok:1"
+              },
+              {
+                "text": "No",
+                "callback_data": "no:1"
+              }
+            ],
+            [
+              {
+                "text": "Open",
+                "url": "https://x.example/"
+              }
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "message": {
+    "chat": 1001,
+    "html": "news",
+    "out": {
+      "chat_id": 1001,
+      "text": "news",
+      "parse_mode": "HTML",
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  "edit": [
+    {
+      "name": "leaves no buttons",
+      "chat": 1001,
+      "message_id": 9,
+      "html": "done",
+      "rows": null,
+      "out": {
+        "chat_id": 1001,
+        "message_id": 9,
+        "text": "done",
+        "parse_mode": "HTML",
+        "link_preview_options": {
+          "is_disabled": true
+        }
+      }
+    },
+    {
+      "name": "new buttons",
+      "chat": 1001,
+      "message_id": 9,
+      "html": "done",
+      "rows": [
+        [
+          [
+            "Undo",
+            "u:1"
+          ]
+        ]
+      ],
+      "out": {
+        "chat_id": 1001,
+        "message_id": 9,
+        "text": "done",
+        "parse_mode": "HTML",
+        "link_preview_options": {
+          "is_disabled": true
+        },
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "Undo",
+                "callback_data": "u:1"
+              }
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "button_data": {
+    "about": "1 to 64 bytes, or Telegram refuses the whole message.",
+    "ok": [
+      "x",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "žžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžž"
+    ],
+    "refused": [
+      "",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "žžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžž"
+    ]
+  }
+}

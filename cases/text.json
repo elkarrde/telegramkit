@@ -1,0 +1,148 @@
+{
+  "about": "Escaping, and keeping messages within Telegram's limit: 4096 characters as Telegram counts them, in UTF-16 units and without the tags.",
+  "escape": [
+    [
+      "plain",
+      "plain"
+    ],
+    [
+      "O'Brien",
+      "O'Brien"
+    ],
+    [
+      "<b> & \"x\"",
+      "&lt;b&gt; &amp; &quot;x&quot;"
+    ],
+    [
+      "&amp;",
+      "&amp;amp;"
+    ],
+    [
+      "Žuta 🏁",
+      "Žuta 🏁"
+    ],
+    [
+      "",
+      ""
+    ]
+  ],
+  "length": [
+    [
+      "",
+      0
+    ],
+    [
+      "abc",
+      3
+    ],
+    [
+      "<b>a&amp;b</b>",
+      3
+    ],
+    [
+      "Ž",
+      1
+    ],
+    [
+      "😀",
+      2
+    ],
+    [
+      "<a href=\"https://x.example/?a=1&amp;b=2\">x</a>",
+      1
+    ],
+    [
+      "O&#039;B",
+      3
+    ]
+  ],
+  "split": [
+    {
+      "name": "short enough",
+      "html": "one\ntwo",
+      "limit": 20,
+      "out": [
+        "one\ntwo"
+      ]
+    },
+    {
+      "name": "between lines",
+      "html": "one\ntwo\nthree",
+      "limit": 10,
+      "out": [
+        "one\ntwo",
+        "three"
+      ]
+    },
+    {
+      "name": "tags don't count",
+      "html": "<b>one</b>\n<b>two</b>\nthree",
+      "limit": 10,
+      "out": [
+        "<b>one</b>\n<b>two</b>",
+        "three"
+      ]
+    },
+    {
+      "name": "no blank lines at the edges",
+      "html": "12345678\n\n\nabcdefgh",
+      "limit": 10,
+      "out": [
+        "12345678",
+        "abcdefgh"
+      ]
+    },
+    {
+      "name": "a line too long loses its tags, not its text",
+      "html": "<b>12345678&amp;0</b>12345\nend",
+      "limit": 10,
+      "out": [
+        "12345678&amp;0",
+        "12345\nend"
+      ]
+    },
+    {
+      "name": "an emoji stays whole",
+      "html": "123456789😀😀",
+      "limit": 10,
+      "out": [
+        "123456789",
+        "😀😀"
+      ]
+    },
+    {
+      "name": "nothing",
+      "html": "",
+      "limit": 10,
+      "out": []
+    },
+    {
+      "name": "only space",
+      "html": " \n ",
+      "limit": 10,
+      "out": []
+    }
+  ],
+  "fit": [
+    {
+      "html": "one\ntwo",
+      "limit": 20,
+      "out": "one\ntwo"
+    },
+    {
+      "html": "one\ntwo\nthree",
+      "limit": 10,
+      "out": "one\ntwo"
+    },
+    {
+      "html": "<b>1234567890</b>12345",
+      "limit": 10,
+      "out": "1234567890"
+    },
+    {
+      "html": "",
+      "limit": 10,
+      "out": ""
+    }
+  ]
+}

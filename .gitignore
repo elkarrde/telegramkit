@@ -1,0 +1,8 @@
+vendor/
+__pycache__/
+.ruff_cache/
+dist/
+.phpunit.cache/
+# Local Claude settings stay private
+.claude/*
+!.claude/skills/
